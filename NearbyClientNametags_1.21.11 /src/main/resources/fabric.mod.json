@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "nearby_client_nametags",
+  "version": "${version}",
+  "name": "Nearby Client Nametags",
+  "description": "Client-side nametags: show nametags only for players you add via /nnt add <name> (up to 24 blocks, line-of-sight).",
+  "authors": [
+    "mak"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "nearby_client_nametags.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "dev.nearbyclientnametags.NearbyClientNametags"
+    ]
+  }
+}
